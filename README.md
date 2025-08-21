@@ -69,3 +69,20 @@ source venv/bin/activate
 
 *   点击 “Generate” 生成，图像自动保存到 `outputs/`。
 
+## 实验结果
+
+1. 通过设计不同风格关键词，成功生成 5 类图像：
+
+*   赛博朋克风格：`realistic, 8K` 关键词提升细节清晰度；
+*   动漫风格：`anime, manga line art` 呈现手绘质感；
+*   油画风格：`oil painting, brush strokes` 模拟笔触效果；
+*   科幻风格：`sci-fi, cyberpunk` 营造未来城市氛围；
+*   莫奈风格：`minimalism, masterpiece` 简化线条与色彩。
+    详细分析见 `report.md`。
+2. 通过使用 img2img 模式将草图转换为高质量图
+
+## 备注
+
+*   项目核心修改：通过 `scripts/``modified-modules.py` 调整 CLIP 模型本地加载路径，解决远程下载失败问题。
+
+*   由于模型体积过大未直接提交至仓库，需通过上述链接下载后存放至指定路径。
