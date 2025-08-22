@@ -1,0 +1,20 @@
+{
+  "model": {
+    "d_model": 64,
+    "n_layers": 2,
+    "n_heads": 4,
+    "d_ff": 512,
+    "dropout": 0.1,
+    "num_classes": 2
+  },
+  "training": {
+    "batch_size": 8,
+    "epochs": 30,
+    "lr": 0.0001,
+    "max_seq_len": 20
+  },
+  "data": {
+    "train_path": "data/train.txt",
+    "test_path": "data/test.txt"
+  }
+}
