@@ -13,7 +13,7 @@ mini_transformer/
 ├── transformer.py     # Transformer模型定义
 ├── config.json        # 参数配置文件
 ├── result/            # 训练结果图
-└── data/              # 数据目录（需自行准备训练/测试文本）
+└── data/              # 数据目录
          ├── train.txt      # 训练数据
          └── test.txt       # 测试数据
          └── sentiment\_dict.txt # 自定义分词词典
